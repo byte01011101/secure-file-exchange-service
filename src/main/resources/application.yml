@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: secure-file-exchange-service
+
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 50MB
+
+
+minio:
+  endpoint: ${ENDPOINT_URL:http://localhost:9000}
+  access-key: ${ACCESS_KEY_ID:minioadmin}
+  secret-key: ${SECRET_ACCESS_KEY:minioadmin}
+  bucket: ${MINIO_BUCKET:file-exchange-service}
+  region: us-east-1
